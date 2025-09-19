@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stitch Design</title>
+  <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+  <link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <style type="text/tailwindcss">
+    :root {
+      --primary-color: #137fec;
+      --secondary-color: #e5e7eb; /* Light gray for inactive toggles */
+      --haptic-feedback-color: rgba(0, 0, 0, 0.1); /* Placeholder for haptic feedback effect */
+    }
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+    .toggle-active {
+      background-color: var(--primary-color);
+    }
+    .toggle-inactive {
+      background-color: var(--secondary-color);
+    }
+    .toggle-handle {
+      box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px, rgba(0, 0, 0, 0.06) 0px 1px 2px;
+    }
+    .haptic-effect {
+      transform: scale(0.98);
+      transition: transform 0.1s ease-out;
+    }
+    .section-enter-active, .section-leave-active {
+        transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+    .section-enter-from, .section-leave-to {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+  </style>
+  <style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+<div class="relative flex size-full min-h-screen flex-col justify-between group/design-root overflow-x-hidden">
+  <div class="flex-grow">
+    <header class="flex items-center justify-between bg-white p-4 border-b border-gray-200 shadow-sm">
+      <button class="text-gray-600 p-2 rounded-full hover:bg-gray-100 active:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-primary-color focus:ring-opacity-50 transition duration-150 ease-in-out" onclick="triggerHapticFeedback(this)">
+        <span class="material-symbols-outlined">
+          arrow_back_ios
+        </span>
+      </button>
+      <h1 class="text-xl font-bold text-gray-900">Settings</h1>
+      <div class="w-8"></div>
+    </header>
+    <main class="p-6 space-y-8">
+      
+      <section>
+        <h2 class="text-sm font-semibold text-gray-500 mb-2 px-2">ACCOUNT</h2>
+        <div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition-shadow duration-300 ease-in-out">
+          <div class="flex items-center gap-4 p-4">
+            <div class="w-16 h-16 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkslMQUPv-AdlWUacMgIqnigfZdyQ_1y70W5e93aESk1yLxq1ZHD3e8OEdl5kKoxSCSEIWTwWLfTlSqTHyGUCLH3r28Ak9SEutayo0sZCJs0a__HQE_zW-2fW2Kp_5DSf2zVUmJtzDTwHhzBU-aAcTeP8KysMoyoqzCadoEHKgcAUbgvKNt5sjQVKISRe_3eR2E2bHZa2iyGZtgQK_5f-AbmWi9BB-cy_3lI4RJr0MjQT_AqrwnFV4d5pYMjsBIW4XJ1cbNPAaqd8");'></div>
+            <div>
+              <p class="text-lg font-semibold text-gray-900">Sophia Miller</p>
+              <p class="text-sm text-gray-500">sophia.miller@email.com</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section>
+        <h2 class="text-sm font-semibold text-gray-500 mb-2 px-2">NOTIFICATIONS</h2>
+        <div class="bg-white rounded-xl shadow-xl divide-y divide-gray-200">
+          <div class="p-4 flex items-center justify-between">
+            <div>
+              <p class="font-medium text-gray-900">Real-time updates</p>
+              <p class="text-sm text-gray-500 max-w-xs">Get notified when someone makes changes to a note you're collaborating on.</p>
+            </div>
+            <label class="relative flex h-8 w-14 cursor-pointer items-center rounded-full p-1 transition-colors toggle-inactive has-[:checked]:toggle-active" onclick="triggerHapticFeedback(this)">
+              <div class="h-6 w-6 rounded-full bg-white transition-transform transform translate-x-0 has-[:checked]:translate-x-6 toggle-handle"></div>
+              <input class="invisible absolute" type="checkbox" checked/>
+            </label>
+          </div>
+          <div class="p-4 flex items-center justify-between">
+            <div>
+              <p class="font-medium text-gray-900">New collaborator alerts</p>
+              <p class="text-sm text-gray-500 max-w-xs">Receive alerts when new collaborators are added to your notes.</p>
+            </div>
+            <label class="relative flex h-8 w-14 cursor-pointer items-center rounded-full p-1 transition-colors toggle-inactive has-[:checked]:toggle-active" onclick="triggerHapticFeedback(this)">
+              <div class="h-6 w-6 rounded-full bg-white transition-transform transform translate-x-0 has-[:checked]:translate-x-6 toggle-handle"></div>
+              <input class="invisible absolute" type="checkbox"/>
+            </label>
+          </div>
+        </div>
+      </section>
+      
+      <section>
+        <h2 class="text-sm font-semibold text-gray-500 mb-2 px-2">GENERAL</h2>
+        <div class="bg-white rounded-xl shadow-xl divide-y divide-gray-200">
+          <button class="w-full text-left p-4 flex items-center justify-between hover:bg-gray-50 transition-colors duration-150 ease-in-out" onclick="triggerHapticFeedback(this); scrollToSection('theme')">
+            <p class="font-medium text-gray-900">Theme</p>
+            <div class="flex items-center gap-2 text-gray-500">
+              <span>Light</span>
+              <span class="material-symbols-outlined text-gray-400 text-base">arrow_forward_ios</span>
+            </div>
+          </button>
+          <button class="w-full text-left p-4 flex items-center justify-between hover:bg-gray-50 transition-colors duration-150 ease-in-out" onclick="triggerHapticFeedback(this); scrollToSection('font-size')">
+            <p class="font-medium text-gray-900">Font size</p>
+            <div class="flex items-center gap-2 text-gray-500">
+              <span>Medium</span>
+              <span class="material-symbols-outlined text-gray-400 text-base">arrow_forward_ios</span>
+            </div>
+          </button>
+        </div>
+      </section>
+      
+      <section>
+        <div class="bg-white rounded-xl shadow-xl divide-y divide-gray-200">
+          <button class="w-full text-left p-4 flex items-center justify-between hover:bg-gray-50 transition-colors duration-150 ease-in-out" onclick="triggerHapticFeedback(this)">
+            <p class="font-medium text-gray-900">Log out</p>
+            <span class="material-symbols-outlined text-gray-400 text-base">arrow_forward_ios</span>
+          </button>
+          <button class="w-full text-left p-4 flex items-center justify-between hover:bg-gray-50 transition-colors duration-150 ease-in-out" onclick="triggerHapticFeedback(this)">
+            <p class="font-medium text-red-600">Delete account</p>
+            <span class="material-symbols-outlined text-red-600 text-base">delete</span>
+          </button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <footer class="sticky bottom-0 bg-white border-t border-gray-200 shadow-md">
+    <nav class="flex justify-around p-2">
+      <a class="flex flex-col items-center justify-center gap-1 text-gray-500 w-1/4 py-2 rounded-lg hover:bg-gray-100 transition-colors duration-200 ease-in-out" href="#">
+        <span class="material-symbols-outlined">description</span>
+        <span class="text-xs font-medium">My Notes</span>
+      </a>
+      <a class="flex flex-col items-center justify-center gap-1 text-gray-500 w-1/4 py-2 rounded-lg hover:bg-gray-100 transition-colors duration-200 ease-in-out" href="#">
+        <span class="material-symbols-outlined">group</span>
+        <span class="text-xs font-medium">Shared</span>
+      </a>
+      <a class="flex flex-col items-center justify-center gap-1 text-gray-500 w-1/4 py-2 rounded-lg hover:bg-gray-100 transition-colors duration-200 ease-in-out" href="#">
+        <span class="material-symbols-outlined">star</span>
+        <span class="text-xs font-medium">Favorites</span>
+      </a>
+      <a class="flex flex-col items-center justify-center gap-1 text-[var(--primary-color)] w-1/4 py-2 rounded-lg bg-primary-color-100 transition-colors duration-200 ease-in-out" href="#">
+        <span class="material-symbols-outlined">settings</span>
+        <span class="text-xs font-bold">Settings</span>
+      </a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+  // Basic haptic feedback simulation (requires user interaction to enable)
+  function triggerHapticFeedback(element) {
+    if (window.navigator.vibrate) {
+      window.navigator.vibrate(20); // Vibrate for 20 milliseconds
+    }
+    // Add a subtle visual feedback effect
+    element.classList.add('haptic-effect');
+    setTimeout(() => {
+      element.classList.remove('haptic-effect');
+    }, 100);
+  }
+
+  // Function to simulate scrolling to a section (for demonstration)
+  function scrollToSection(sectionId) {
+      const section = document.getElementById(sectionId);
+      if (section) {
+          section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+  }
+
+  // Initialize toggle states and apply classes
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+      const label = checkbox.closest('label');
+      if (checkbox.checked) {
+        label.classList.add('toggle-active');
+        label.classList.remove('toggle-inactive');
+      } else {
+        label.classList.add('toggle-inactive');
+        label.classList.remove('toggle-active');
+      }
+      checkbox.addEventListener('change', () => {
+        if (checkbox.checked) {
+          label.classList.add('toggle-active');
+          label.classList.remove('toggle-inactive');
+        } else {
+          label.classList.add('toggle-inactive');
+          label.classList.remove('toggle-active');
+        }
+        triggerHapticFeedback(label); // Haptic feedback on toggle change
+      });
+    });
+
+    // Add click listeners for buttons to trigger haptic feedback
+    document.querySelectorAll('button').forEach(button => {
+        if (!button.classList.contains('toggle-switch')) { // Avoid double-triggering on toggles
+            button.addEventListener('click', () => triggerHapticFeedback(button));
+        }
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+    :root {
+      --primary-color: #137fec;
+      --secondary-color: #F0F2F4;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gray-50">
+<div class="relative flex size-full min-h-screen flex-col justify-between group/design-root overflow-x-hidden">
+<div class="flex flex-col">
+<header class="sticky top-0 z-10 bg-white shadow-sm">
+<div class="flex items-center p-4">
+<button class="text-gray-600">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-gray-900 text-xl font-bold leading-tight tracking-tighter flex-1 text-center pr-6">Shared with Me</h1>
+</div>
+<div class="px-4 pb-4">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-500">search</span>
+<input class="form-input w-full rounded-full border-gray-200 bg-gray-100 pl-10 pr-4 py-2.5 text-base font-normal leading-normal text-gray-900 placeholder:text-gray-500 focus:ring-2 focus:ring-[var(--primary-color)] focus:border-transparent" placeholder="Search shared notes" value=""/>
+</div>
+</div>
+<div class="px-4 pb-4">
+<div class="flex items-center gap-2">
+<span class="text-sm font-medium text-gray-700">Sort by:</span>
+<div class="relative">
+<select class="form-select rounded-full border-gray-300 bg-gray-100 pl-4 pr-8 py-1.5 text-sm font-medium text-gray-900 focus:ring-2 focus:ring-[var(--primary-color)] focus:border-transparent appearance-none">
+<option>All Permissions</option>
+<option>Can Edit</option>
+<option>Can View</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-gray-500 pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<ul class="divide-y divide-gray-200">
+<li class="flex items-center gap-4 bg-white p-4 transition-colors hover:bg-gray-50">
+<div class="flex items-center justify-center rounded-xl bg-[var(--secondary-color)] shrink-0 size-12 text-gray-600">
+<span class="material-symbols-outlined text-3xl">description</span>
+</div>
+<div class="flex-grow">
+<h3 class="text-gray-900 text-base font-semibold leading-tight">Project Kickoff Notes</h3>
+<p class="text-gray-500 text-sm font-normal">Shared by Alex</p>
+</div>
+<div class="flex items-center gap-2 text-sm text-gray-500">
+<span class="material-symbols-outlined text-base">edit</span>
+<span>Can edit</span>
+</div>
+</li>
+<li class="flex items-center gap-4 bg-white p-4 transition-colors hover:bg-gray-50">
+<div class="flex items-center justify-center rounded-xl bg-[var(--secondary-color)] shrink-0 size-12 text-gray-600">
+<span class="material-symbols-outlined text-3xl">description</span>
+</div>
+<div class="flex-grow">
+<h3 class="text-gray-900 text-base font-semibold leading-tight">Team Meeting Agenda</h3>
+<p class="text-gray-500 text-sm font-normal">Shared by Sarah</p>
+</div>
+<div class="flex items-center gap-2 text-sm text-gray-500">
+<span class="material-symbols-outlined text-base">visibility</span>
+<span>Can view</span>
+</div>
+</li>
+<li class="flex items-center gap-4 bg-white p-4 transition-colors hover:bg-gray-50">
+<div class="flex items-center justify-center rounded-xl bg-[var(--secondary-color)] shrink-0 size-12 text-gray-600">
+<span class="material-symbols-outlined text-3xl">description</span>
+</div>
+<div class="flex-grow">
+<h3 class="text-gray-900 text-base font-semibold leading-tight">Client Feedback</h3>
+<p class="text-gray-500 text-sm font-normal">Shared by David</p>
+</div>
+<div class="flex items-center gap-2 text-sm text-gray-500">
+<span class="material-symbols-outlined text-base">edit</span>
+<span>Can edit</span>
+</div>
+</li>
+<li class="flex items-center gap-4 bg-white p-4 transition-colors hover:bg-gray-50">
+<div class="flex items-center justify-center rounded-xl bg-[var(--secondary-color)] shrink-0 size-12 text-gray-600">
+<span class="material-symbols-outlined text-3xl">description</span>
+</div>
+<div class="flex-grow">
+<h3 class="text-gray-900 text-base font-semibold leading-tight">Marketing Strategy</h3>
+<p class="text-gray-500 text-sm font-normal">Shared by Emily</p>
+</div>
+<div class="flex items-center gap-2 text-sm text-gray-500">
+<span class="material-symbols-outlined text-base">visibility</span>
+<span>Can view</span>
+</div>
+</li>
+<li class="flex items-center gap-4 bg-white p-4 transition-colors hover:bg-gray-50">
+<div class="flex items-center justify-center rounded-xl bg-[var(--secondary-color)] shrink-0 size-12 text-gray-600">
+<span class="material-symbols-outlined text-3xl">description</span>
+</div>
+<div class="flex-grow">
+<h3 class="text-gray-900 text-base font-semibold leading-tight">Product Roadmap</h3>
+<p class="text-gray-500 text-sm font-normal">Shared by Michael</p>
+</div>
+<div class="flex items-center gap-2 text-sm text-gray-500">
+<span class="material-symbols-outlined text-base">edit</span>
+<span>Can edit</span>
+</div>
+</li>
+</ul>
+</main>
+</div>
+<footer class="sticky bottom-0 bg-white border-t border-gray-200">
+<nav class="flex justify-around py-2">
+<a class="flex flex-col items-center justify-end gap-1 text-gray-600 w-1/4" href="#">
+<span class="material-symbols-outlined">description</span>
+<p class="text-xs font-medium">My Notes</p>
+</a>
+<a class="flex flex-col items-center justify-end gap-1 text-[var(--primary-color)] w-1/4" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-xs font-medium">Shared</p>
+</a>
+<a class="flex flex-col items-center justify-end gap-1 text-gray-600 w-1/4" href="#">
+<span class="material-symbols-outlined">star</span>
+<p class="text-xs font-medium">Favorites</p>
+</a>
+<a class="flex flex-col items-center justify-end gap-1 text-gray-600 w-1/4" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-xs font-medium">Settings</p>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

@@ -1,0 +1,110 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #137fec;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gray-50">
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="flex-grow pb-24">
+<div class="flex items-center justify-between bg-white p-4">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-gray-600 hover:bg-gray-100">
+<span class="material-symbols-outlined"> menu </span>
+</button>
+<h1 class="text-xl font-bold text-gray-800">My Notes</h1>
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-gray-600 hover:bg-gray-100">
+<span class="material-symbols-outlined"> more_vert </span>
+</button>
+</div>
+<div class="sticky top-0 z-10 bg-white/80 p-4 backdrop-blur-sm">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"> search </span>
+<input class="form-input w-full rounded-full border-gray-200 bg-gray-100 py-3 pl-10 pr-4 text-base text-gray-800 placeholder:text-gray-500 focus:border-[var(--primary-color)] focus:ring-[var(--primary-color)]" placeholder="Search notes" value=""/>
+</div>
+</div>
+<div class="space-y-3 p-4">
+<div class="flex cursor-pointer items-center gap-4 rounded-lg bg-white p-4 shadow-sm transition-shadow hover:shadow-md">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[var(--primary-color)]">
+<span class="material-symbols-outlined"> grocery </span>
+</div>
+<div class="flex-grow">
+<p class="font-semibold text-gray-800">Weekly Groceries</p>
+<p class="text-sm text-gray-500 line-clamp-1">Milk, Bread, Eggs, Cheese, Fruits, Vegetables...</p>
+</div>
+<span class="material-symbols-outlined text-gray-400"> chevron_right </span>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-lg bg-white p-4 shadow-sm transition-shadow hover:shadow-md">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-600">
+<span class="material-symbols-outlined"> groups </span>
+</div>
+<div class="flex-grow">
+<p class="font-semibold text-gray-800">Team Meeting Ideas</p>
+<p class="text-sm text-gray-500 line-clamp-1">Brainstorming for Q3 project, team building activities.</p>
+</div>
+<span class="material-symbols-outlined text-gray-400"> chevron_right </span>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-lg bg-white p-4 shadow-sm transition-shadow hover:shadow-md">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-purple-100 text-purple-600">
+<span class="material-symbols-outlined"> article </span>
+</div>
+<div class="flex-grow">
+<p class="font-semibold text-gray-800">Blog Post Draft</p>
+<p class="text-sm text-gray-500 line-clamp-1">Title: The Future of Collaborative Work. Intro paragraph...</p>
+</div>
+<span class="material-symbols-outlined text-gray-400"> chevron_right </span>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-lg bg-white p-4 shadow-sm transition-shadow hover:shadow-md">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-full bg-orange-100 text-orange-600">
+<span class="material-symbols-outlined"> phone_in_talk </span>
+</div>
+<div class="flex-grow">
+<p class="font-semibold text-gray-800">Client Call Notes</p>
+<p class="text-sm text-gray-500 line-clamp-1">Follow up on action items from the call with ACME Corp.</p>
+</div>
+<span class="material-symbols-outlined text-gray-400"> chevron_right </span>
+</div>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 z-20 flex justify-around border-t border-gray-200 bg-white py-2">
+<a class="flex flex-col items-center justify-center gap-1 text-[var(--primary-color)]" href="#">
+<span class="material-symbols-outlined"> description </span>
+<span class="text-xs font-medium">My Notes</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 hover:text-[var(--primary-color)]" href="#">
+<span class="material-symbols-outlined"> group </span>
+<span class="text-xs font-medium">Shared</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 hover:text-[var(--primary-color)]" href="#">
+<span class="material-symbols-outlined"> favorite </span>
+<span class="text-xs font-medium">Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-500 hover:text-[var(--primary-color)]" href="#">
+<span class="material-symbols-outlined"> settings </span>
+<span class="text-xs font-medium">Settings</span>
+</a>
+<div class="absolute -top-8 flex items-center justify-center">
+<button class="flex size-16 items-center justify-center rounded-full bg-[var(--primary-color)] text-white shadow-lg transition-transform hover:scale-105">
+<span class="material-symbols-outlined text-3xl"> add </span>
+</button>
+</div>
+</div>
+</div>
+</body></html>
